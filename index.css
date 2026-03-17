@@ -1,0 +1,36 @@
+.Header1{
+  background-color: rgb(127, 127, 239);
+  display:flex;
+  justify-content: center;
+  height:60px;
+  align-items: center;
+}
+.Footer1{
+    background-color: yellowgreen;
+    margin-top:61vh;
+    height:30px;
+}
+body{
+    background-color: antiquewhite;
+}
+*{
+    margin:0;
+    padding:0;
+}
+.card{
+    margin-left:370px;
+    display:flex;
+    gap:30px;
+    padding:20px;
+}
+.card1{
+    width:200px;
+    padding:20px;
+    border:1px solid gray;
+    border-radius:10px;
+    background-color: rgb(160, 211, 160);
+    height:100px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
